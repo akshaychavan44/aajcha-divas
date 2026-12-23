@@ -1,0 +1,63 @@
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/wall</item>
+        <item name="android:colorPrimary">@color/peacock</item>
+        <item name="android:colorAccent">@color/peacock</item>
+        <item name="android:statusBarColor">@color/wall</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/ink_soft</item>
+    </style>
+    <style name="Label" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/ink_soft</item>
+    </style>
+    <style name="Value" parent="Label">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ink</item>
+    </style>
+    <style name="Detail" parent="Label">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/ink</item>
+    </style>
+    <style name="Rule" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">14dp</item>
+        <item name="android:background">@color/rule</item>
+    </style>
+    <style name="PrimaryButton" parent="android:Widget.Material.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/button_primary</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">80dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+    <style name="QuietButton" parent="PrimaryButton">
+        <item name="android:background">@drawable/button_quiet</item>
+        <item name="android:textColor">@color/peacock</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:minHeight">60dp</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+    </style>
+    <style name="Section" parent="Value">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/peacock</item>
+        <item name="android:layout_marginTop">32dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:accessibilityHeading" tools:targetApi="28" xmlns:tools="http://schemas.android.com/tools">true</item>
+    </style>
+    <style name="Toggle" parent="Detail">
+        <item name="android:minHeight">64dp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+</resources>

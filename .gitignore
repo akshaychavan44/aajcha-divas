@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+release/
+__pycache__/
+local.properties
+# Never publish the signing key.
+signing-key-backup/
+*.jks
+*.keystore
+# Only the published APKs, which the app's update button downloads, belong here.
+*.apk
+!/AajchaDivas-*.apk

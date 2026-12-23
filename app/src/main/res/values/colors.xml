@@ -1,0 +1,10 @@
+<resources>
+    <color name="wall">#DCE7E4</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="ink">#14282B</color>
+    <color name="ink_soft">#47595B</color>
+    <color name="vermilion">#C22F1B</color>
+    <color name="peacock">#0B5A5E</color>
+    <color name="rule">#C3D1CE</color>
+    <color name="ripple">#33FFFFFF</color>
+</resources>

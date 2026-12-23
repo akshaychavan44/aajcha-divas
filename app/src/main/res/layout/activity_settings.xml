@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/paper"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <Button android:id="@+id/back" style="@style/QuietButton" android:text="@string/back" />
+
+            <TextView style="@style/Section" android:text="@string/section_auto" />
+            <Switch android:id="@+id/auto" style="@style/Toggle" android:text="@string/auto" />
+            <Switch android:id="@+id/every_unlock" style="@style/Toggle" android:text="@string/every_unlock" />
+            <Button android:id="@+id/start_time" style="@style/QuietButton" android:layout_marginTop="8dp" />
+            <TextView style="@style/Label" android:layout_marginTop="8dp" android:text="@string/start_time_hint" />
+
+            <TextView style="@style/Section" android:text="@string/section_voice" />
+            <Button android:id="@+id/voice" style="@style/QuietButton" android:text="@string/choose_voice" />
+            <TextView
+                android:id="@+id/speed_label"
+                style="@style/Detail"
+                android:layout_marginTop="16dp"
+                android:labelFor="@id/speed" />
+            <SeekBar
+                android:id="@+id/speed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="56dp" />
+            <TextView
+                android:id="@+id/volume_label"
+                style="@style/Detail"
+                android:layout_marginTop="8dp"
+                android:labelFor="@id/volume" />
+            <SeekBar
+                android:id="@+id/volume"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="56dp" />
+            <Button
+                android:id="@+id/test"
+                style="@style/PrimaryButton"
+                android:layout_marginTop="8dp"
+                android:minHeight="64dp"
+                android:text="@string/test_voice"
+                android:textSize="22sp" />
+
+            <TextView style="@style/Section" android:text="@string/section_reminders" />
+            <Switch android:id="@+id/ekadashi_reminder" style="@style/Toggle" android:text="@string/ekadashi_reminder" />
+            <Switch android:id="@+id/festival_reminder" style="@style/Toggle" android:text="@string/festival_reminder" />
+
+            <TextView style="@style/Section" android:text="@string/section_phone" />
+            <TextView style="@style/Label" android:layout_marginBottom="12dp" android:text="@string/phone_hint" />
+            <Button android:id="@+id/battery" style="@style/QuietButton" android:text="@string/battery" />
+            <Button
+                android:id="@+id/autostart"
+                style="@style/QuietButton"
+                android:layout_marginTop="12dp"
+                android:text="@string/autostart" />
+
+            <TextView style="@style/Section" android:text="@string/section_app" />
+            <TextView android:id="@+id/version" style="@style/Label" android:layout_marginBottom="12dp" />
+            <Button android:id="@+id/update" style="@style/QuietButton" android:text="@string/update" />
+            <TextView
+                android:id="@+id/update_status"
+                style="@style/Detail"
+                android:layout_marginTop="8dp"
+                android:accessibilityLiveRegion="polite"
+                android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

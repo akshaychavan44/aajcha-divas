@@ -14,15 +14,13 @@ A simple Android app that speaks the day, the date and today's festival in Marat
 - Includes the calendar for 2026 to 2036, so it works without internet. Internet is needed only for updates, and for some Marathi voices.
 - Has no ads and no account, and collects no personal data.
 
-## Install
+## Set up on a phone
 
-You need Android 8.0 or newer, with a Marathi text-to-speech voice (Google's is free).
+The app needs Android 8.0 or newer and a Marathi text-to-speech voice (Google's is free).
 
-1. Download the `AajchaDivas-…apk` file with the highest number from the [download page](https://github.com/akshaychavan44/aajcha-divas).
-2. Open it on the phone and tap **Install**. Android may ask you to allow installs from your browser or file manager.
-3. Open the app and tap **आजचे ऐका** to check the voice.
-4. In **सेटिंग्ज**, tap **बॅटरीची परवानगी द्या** and allow it. If the phone has an auto start setting, turn that on too.
-5. On the phone's own page for this app, turn off **Pause app activity if unused**, if it is there.
+1. Open the app and tap **आजचे ऐका** to check the voice.
+2. In **सेटिंग्ज**, tap **बॅटरीची परवानगी द्या** and allow it. If the phone has an auto start setting, turn that on too.
+3. On the phone's own page for this app, turn off **Pause app activity if unused**, if it is there.
 
 ## Update
 
@@ -38,3 +36,20 @@ Open **सेटिंग्ज**, scroll to the bottom and tap **अपडे�
 ## About the dates
 
 Tithis, Ekadashis and festivals are calculated for Mumbai, using Maharashtra's amanta months and India time. When the Smarta and Bhagwat Ekadashi fall on different days, the app announces both. Printed calendars can sometimes differ by a day, so please check important fasts with your own calendar.
+
+## The code
+
+The app is written in Kotlin with plain Android views and has no third-party libraries.
+
+- `app/` is the Android app.
+- `app/src/main/assets/panchang.db` is the calendar the app reads.
+- `tools/panchang/` is the Python code that calculates that calendar, with its tests.
+- `latest.json` and the `AajchaDivas-*.apk` files are what the **अपडेट करा** button downloads. Keep them in this folder, or updates stop working.
+
+To build it, you need JDK 17 or newer and the Android SDK:
+
+```
+./gradlew testDebugUnitTest assembleRelease
+```
+
+The build output goes to `.aajcha-divas-build` in your home folder. An app you build yourself is signed with your own key, so it will not install over a copy signed with another key.
